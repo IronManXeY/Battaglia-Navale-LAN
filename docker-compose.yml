@@ -1,0 +1,17 @@
+services:
+  server:
+    build: ./server
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+
+  web:
+    build:
+      context: ./web
+      args:
+        - VITE_SERVER_URL=http://localhost:3000
+    ports:
+      - "8080:80"
+    depends_on:
+      - server
