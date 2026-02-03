@@ -4,6 +4,22 @@ Gioco di **Battaglia Navale multiplayer in LAN**, realizzato con **React + Node.
 
 Due giocatori sulla **stessa rete locale** possono creare o unirsi a una stanza, piazzare le navi e giocare in tempo reale dal browser.
 
+## 📑 Indice
+
+-  [Caratteristiche](#Caratteristiche)
+-  [Requisiti](#Requisiti)
+-  [Avvio rapido](#Avvio-rapido)
+  - [Clona il repository](#Clona-il-repository)
+  - [Avvia l'applicazione](#Avvia-l'applicazione)
+  - [Apri il browser](#Apri-il-browser)
+-  [Giocare in LAN](#Giocare-in-LAN)
+-  [Arrestare l'applicazione](#Arrestare-l'applicazione)
+-  [Struttura del progetto](#Struttura-del-progetto)
+-  [Tecnologie utilizzate](#Tecnologie-utilizzate)
+-  [Note](#Note)
+-  [Licenza](#Licenza)
+-  [Autore](#Autore)
+
 ---
 
 ##  Caratteristiche
